@@ -31,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: myphone
-          path: build/libs/*.jar
+          path: myphone-0.3/build/libs/*.jar
