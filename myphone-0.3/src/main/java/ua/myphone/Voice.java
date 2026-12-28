@@ -12,9 +12,9 @@ import java.util.UUID;
 /** Everything that touches Simple Voice Chat internals is here. */
 final class Voice {
     static boolean ready() {
+        // The client exists only after the server's voice chat has accepted us.
         var client = ClientManager.getClient();
-        return ClientManager.isServerCompatible() && client != null
-            && client.getConnection() != null && client.getConnection().isInitialized();
+        return client != null && client.getConnection() != null && client.getConnection().isInitialized();
     }
 
     static void create(String name, String password) {
