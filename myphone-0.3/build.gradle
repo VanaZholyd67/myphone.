@@ -1,4 +1,4 @@
-plugins { id 'fabric-loom' version '1.7-SNAPSHOT' }
+plugins { id 'fabric-loom' version '1.17.19' }
 version = '0.3.0'
 repositories {
     mavenCentral()
